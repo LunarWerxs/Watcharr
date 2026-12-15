@@ -11,7 +11,7 @@
 [![Works with Radarr and Sonarr](https://img.shields.io/badge/works_with-Radarr_%26_Sonarr-f5c518?style=flat-square)](#set-it-up)
 [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
 
-[**▶ Open IMDb Watcharr**](https://watcharr.lunarwerx.com) · [Features](#features) · [Set it up](#set-it-up) · [How it works](#how-it-works) · [FAQ](#faq)
+[**▶ Open IMDb Watcharr**](https://watcharr.lunarwerx.com) · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.lunarwerx.watcharr) · [Features](#features) · [Set it up](#set-it-up) · [How it works](#how-it-works) · [FAQ](#faq)
 
 <br />
 
@@ -163,9 +163,9 @@ The links are built from the IMDb id, so the same list always maps to the same t
                               the sync job  ─────▶  IMDb's API
 ```
 
-- **IMDb is read on a schedule.** A sync job reads each list (a pasted one within about five
-  minutes, a followed one every 15) and hands the snapshot to Watcharr, which stores it and serves it.
-  It runs in this repository's Actions tab, so you can see every run.
+- **IMDb is read on a schedule.** Watcharr's sync server checks for newly pasted lists about
+  once a minute and refreshes followed lists about every 15 minutes. Your links serve the latest
+  successful snapshot.
 - **Each link is a tiny Radarr or Sonarr.** `{link}/api/v3/movie` answers as Radarr's movie list (by
   TMDB id) and `{link}/api/v3/series` as Sonarr's series list (by TVDB id), along with the pickers the
   list form asks for. Any API key is accepted, since the list is public anyway.
@@ -183,11 +183,29 @@ The links are built from the IMDb id, so the same list always maps to the same t
 
 ---
 
+## Watcharr on your phone
+
+Get the free [Android app](https://play.google.com/store/apps/details?id=com.lunarwerx.watcharr)
+or scan the QR code on the [Watcharr website](https://watcharr.lunarwerx.com/#app).
+On iPhone and iPad, you can use [Watcharr in your browser](https://watcharr.lunarwerx.com/).
+
+Paste a public IMDb link as a guest to copy your Radarr, Sonarr or combined feed.
+The app remembers your last 30 lists on that phone. Sign in with the same Connections
+account you use on the website to see your followed lists and share lists with your household.
+
+In **Settings → Reminders and privacy**, you can schedule a Friday reminder for 6 PM
+local time. On Android you can also turn on push notifications from Watcharr.
+Reminders and diagnostic sharing are optional and start off.
+
 ## Privacy
 
 - **Making links needs nothing but a public IMDb URL.** No account, no email.
-- **Signing in stores one opaque id**, used to remember which lists you follow. No name, no email, no
-  profile.
+- **Signing in with Connections** lets Watcharr remember which lists you follow using your account ID.
+  Watcharr uses your display name for mobile sessions and shared lists. Other members see your
+  name, and an invitation shows the list creator's name. Watcharr does not request your email.
+- **Delete Watcharr data** under **Settings → Account** removes your follows, memberships,
+  contributions and shared lists you own. Those lists disappear for everyone. Your Connections
+  account stays active. See [app privacy and deletion options](https://watcharr.lunarwerx.com/watcharr-privacy#delete).
 - **The bookmark never sends your API key anywhere.** It runs inside your own Radarr or Sonarr and
   talks only to that app.
 - **Analytics are LunarWerx's own:** a page-view pixel that honours Do Not Track and Global Privacy
@@ -197,17 +215,16 @@ The links are built from the IMDb id, so the same list always maps to the same t
 
 ## Known limits
 
-- **A brand-new list takes a few minutes.** It is read on the next sync run (about five minutes);
-  until then its links answer `503` with a `Retry-After`, and the page fills in by itself when it
-  lands.
+- **New lists need an initial sync.** Until it finishes, the links return `503` with a
+  `Retry-After` header. The page updates automatically when the list is ready.
 - **Private lists cannot be read.** IMDb answers them with a permission error, and the page says so.
 - **Some shows cannot reach Sonarr.** Sonarr only adds shows listed on TheTVDB. The ones that are
   not are usually shows that were announced and never made; they join the link if they are ever
   listed.
 - **A movie reaches Radarr's own list type once TMDB knows it.** The rare one TMDB does not know
   stays in the RSS answer only.
-- **Scheduled runs drift.** GitHub delays scheduled jobs under load, so 5 and 15 minutes are floors,
-  not a clock.
+- **Refresh times vary.** Watcharr, Radarr and Sonarr check for updates on separate schedules.
+  A change on IMDb can take another polling cycle to appear in Radarr or Sonarr.
 - **Personal use only.** IMDb's API forbids public and commercial use of its data, so Watcharr feeds
   one household's Radarr and Sonarr, not a public index or a business.
 
