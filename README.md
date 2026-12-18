@@ -11,7 +11,7 @@
 [![Works with Radarr and Sonarr](https://img.shields.io/badge/works_with-Radarr_%26_Sonarr-f5c518?style=flat-square)](#set-it-up)
 [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
 
-[**▶ Open IMDb Watcharr**](https://watcharr.lunarwerx.com) · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.lunarwerx.watcharr) · [Features](#features) · [Set it up](#set-it-up) · [How it works](#how-it-works) · [FAQ](#faq)
+[**▶ Open IMDb Watcharr**](https://watcharr.lunarwerx.com) · [Download on the App Store](https://apps.apple.com/app/id6847553908) · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.lunarwerx.watcharr) · [Features](#features) · [Set it up](#set-it-up) · [How it works](#how-it-works) · [FAQ](#faq)
 
 <br />
 
@@ -185,9 +185,8 @@ The links are built from the IMDb id, so the same list always maps to the same t
 
 ## Watcharr on your phone
 
-Get the free [Android app](https://play.google.com/store/apps/details?id=com.lunarwerx.watcharr)
-or scan the QR code on the [Watcharr website](https://watcharr.lunarwerx.com/#app).
-On iPhone and iPad, you can use [Watcharr in your browser](https://watcharr.lunarwerx.com/).
+Get the free [iPhone and iPad app](https://apps.apple.com/app/id6847553908) or [Android app](https://play.google.com/store/apps/details?id=com.lunarwerx.watcharr),
+or scan the Android QR code on the [Watcharr website](https://watcharr.lunarwerx.com/#app).
 
 Paste a public IMDb link as a guest to copy your Radarr, Sonarr or combined feed.
 The app remembers your last 30 lists on that phone. Sign in with the same Connections
