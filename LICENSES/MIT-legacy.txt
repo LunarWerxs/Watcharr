@@ -1,6 +1,6 @@
 IMDb Watcharr was offered under the MIT License below up to and including
-commit 25bc710 (2026-09-27). Every later version is offered under the PolyForm
-Noncommercial License 1.0.0 in ../LICENSE. Changing the terms of later versions
+commit 25bc710 (2026-09-27). Later versions are governed by the proprietary
+Software License Agreement in ../LICENSE. Changing the terms of later versions
 does not take back what the MIT License already granted for those earlier copies.
 
 ---

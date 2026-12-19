@@ -1,133 +1,80 @@
-# PolyForm Noncommercial License 1.0.0
+# Watcharr Software License Agreement (Proprietary — All Rights Reserved)
 
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
+**Required Notice:** Copyright © 2026 LunarWerx LLC. All Rights Reserved.
 
-## Acceptance
+## Plain-English Summary
 
-In order to get any license under these terms, you must agree
-to them as both strict obligations and conditions to all
-your licenses.
+This summary is provided for convenience only and is not a substitute for the Binding Terms below. In the event of any conflict, the Binding Terms govern.
 
-## Copyright License
+- **Proprietary software:** Watcharr, including its private source code, hosted service at [watcharr.lunarwerx.com](https://watcharr.lunarwerx.com), client applications, documentation, and published artifacts, is proprietary software owned by LunarWerx LLC. It is not open-source software.
+- **Free tier (Personal & Qualified Non-Profit):** Watcharr is free for personal, home, non-commercial use and for qualified non-profit organizations (registered charities, schools/educational institutions, and non-profit public research organizations).
+- **No commercial, business, or government use:** Businesses, freelancers doing paid work, for-profit organizations, and government offices are not eligible for the free tier. Because Watcharr reads lists from IMDb's API—and IMDb's own terms forbid public, commercial, or non-private use of its data—no general commercial license is offered for sale. Any commercial, business, or government use is prohibited unless you hold a separate written agreement with IMDb and explicit written authorization from LunarWerx LLC.
+- **No redistribution or reverse engineering:** You may not copy, redistribute, resell, sublicense, host as a commercial or third-party service, modify, or reverse engineer the Software.
+- **Legacy MIT copies:** Copies up to and including commit `25bc710` (2026-09-27) were released under the MIT License (preserved in `LICENSES/MIT-legacy.txt`); those earlier copies keep their original MIT terms.
 
-The licensor grants you a copyright license for the
-software to do everything you might do with the software
-that would otherwise infringe the licensor's copyright
-in it for any permitted purpose.  However, you may
-only distribute the software according to [Distribution
-License](#distribution-license) and make changes or new works
-based on the software according to [Changes and New Works
-License](#changes-and-new-works-license).
+---
 
-## Distribution License
+## Binding Terms
 
-The licensor grants you an additional copyright license
-to distribute copies of the software.  Your license
-to distribute covers distributing the software with
-changes and new works permitted by [Changes and New Works
-License](#changes-and-new-works-license).
+### 1. Definitions
 
-## Notices
+- **"Licensor"** means **LunarWerx LLC**, its successors, and assigns.
+- **"Software"** means **Watcharr** (also previously referred to as IMDb Watcharr), including the private source code, hosted web service, APIs, client applications, documentation, assets, and any updates or published files provided by Licensor after commit `25bc710` (2026-09-27).
+- **"You"** or **"Licensee"** means the individual or legal entity accessing or using the Software.
+- **"Personal Use"** means private, non-commercial use by an individual or household on personal devices or personal media setups, without generating revenue or supporting any business or paid activity.
+- **"Qualified Non-Profit Organization"** means a registered charitable organization, accredited school or educational institution, or non-profit public research organization, acting solely within its non-profit mission and not for commercial gain.
+- **"Commercial Use"** means any use by or on behalf of a business, sole proprietorship, freelancer or contractor performing paid work, for-profit organization, or government office or agency, as well as any use involving sale, resale, paid hosting, bundling into a commercial product or service, advertising, or revenue generation.
 
-You must ensure that anyone who gets a copy of any part of
-the software from you also gets a copy of these terms or the
-URL for them above, as well as copies of any plain-text lines
-beginning with `Required Notice:` that the licensor provided
-with the software.  For example:
+### 2. Grant of License
 
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+Subject to strict compliance with this Agreement, Licensor grants You a limited, revocable, non-exclusive, non-transferable, non-sublicensable license to access and use the Software solely as follows:
 
-## Changes and New Works License
+1. **Personal and Qualified Non-Profit Free Tier:** If You are an individual engaging in Personal Use or a Qualified Non-Profit Organization, You may use the hosted Watcharr service and any published materials made available to You at no charge (`$0`) strictly for non-commercial purposes.
+2. **Commercial, Business, and Government Exclusion (IMDb API Restriction):** Businesses, freelancers doing paid work, for-profit organizations, and government offices are not granted any license under the free tier. Because Watcharr retrieves list data from IMDb's API and IMDb's terms prohibit public, commercial, or non-private use of IMDb data, LunarWerx LLC does not offer a standard paid commercial license for Watcharr. No Commercial Use is permitted without (a) a separate written agreement from IMDb authorizing your intended use and (b) a separate written commercial license executed by LunarWerx LLC.
 
-The licensor grants you an additional copyright license to
-make changes and new works based on the software for any
-permitted purpose.
+### 3. Restrictions
 
-## Patent License
+Except as expressly permitted in Section 2 or required by mandatory applicable law that cannot be waived by contract, You shall not:
 
-The licensor grants you a patent license for the software that
-covers patent claims the licensor can license, or becomes able
-to license, that you would infringe by using the software.
+- copy, reproduce, publish, distribute, sell, resell, rent, lease, lend, sublicense, or transfer the Software or any portion of it;
+- operate, host, mirror, or make the Software available as a Software-as-a-Service (SaaS), managed service, seedbox add-on, or multi-tenant service for third parties;
+- modify, adapt, translate, or create derivative works based on the Software;
+- reverse engineer, decompile, disassemble, or otherwise attempt to derive the source code or underlying algorithms of the Software;
+- bypass, disable, or interfere with any access control, rate limit, authentication, or license enforcement mechanism; or
+- remove, alter, or obscure any copyright, trademark, or proprietary notice (including the Required Notice above).
 
-## Noncommercial Purposes
+### 4. Updates and Version Retirement
 
-Any noncommercial purpose is a permitted purpose.
+Licensor may update, modify, suspend, or discontinue any feature, endpoint, client build, or version of the Software at any time without obligation. Any updates or new releases provided by Licensor are governed by this Agreement unless accompanied by separate written terms.
 
-## Personal Uses
+### 5. Ownership
 
-Personal use for research, experiment, and testing for
-the benefit of public knowledge, personal study, private
-entertainment, hobby projects, amateur pursuits, or religious
-observance, without any anticipated commercial application,
-is use for a permitted purpose.
+The Software is licensed, not sold. LunarWerx LLC retains all right, title, and interest in and to the Software, including all copyrights, patents, trade secrets, trademarks, and other intellectual property rights. All rights not expressly granted to You in this Agreement are reserved by LunarWerx LLC.
 
-## Noncommercial Organizations
+### 6. Third-Party Components and Earlier Releases
 
-Use by any charitable organization, educational institution,
-public research organization, public safety or health
-organization, environmental protection organization,
-or government institution is use for a permitted purpose
-regardless of the source of funding or obligations resulting
-from the funding.
+- **Third-Party Materials:** The Software may include or interact with third-party open-source packages (which remain governed by their respective licenses in `node_modules` or build notices) and third-party services including IMDb, TMDB, and TVMaze. Watcharr uses the TMDB API but is not endorsed or certified by TMDB, and is not affiliated with IMDb. Your use of third-party data or services remains subject to those third parties' terms.
+- **Earlier MIT Versions:** Versions of IMDb Watcharr up to and including commit `25bc710` (2026-09-27) were distributed under the MIT License (see `LICENSES/MIT-legacy.txt`). This Agreement does not revoke permissions previously granted for those specific earlier copies.
 
-## Fair Use
+### 7. Termination
 
-You may have "fair use" rights for the software under the
-law. These terms do not limit them.
+This Agreement and the licenses granted hereunder terminate automatically and immediately if You breach any term of this Agreement. Licensor may also suspend or terminate Your access to the hosted service at any time for misuse, excessive load, or violation of these terms. Upon termination, You must immediately cease all use of the Software and destroy any copies in Your possession or control. Sections 1, 3, 5, 6, 7, 8, 9, 10, and 11 survive termination.
 
-## No Other Rights
+### 8. Disclaimer of Warranty
 
-These terms do not allow you to sublicense or transfer any of
-your licenses to anyone else, or prevent the licensor from
-granting licenses to anyone else.  These terms do not imply
-any other licenses.
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LUNARWERX LLC DISCLAIMS ALL WARRANTIES, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, AVAILABILITY, AND NON-INFRINGEMENT.
 
-## Patent Defense
+### 9. Limitation of Liability
 
-If you make any written claim that the software infringes or
-contributes to infringement of any patent, your patent license
-for the software granted under these terms ends immediately. If
-your company makes such a claim, your patent license ends
-immediately for work on behalf of your company.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL LUNARWERX LLC BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROFITS, REVENUE, OR GOODWILL, ARISING OUT OF OR RELATED TO THIS AGREEMENT OR THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. TO THE EXTENT ANY LIABILITY CANNOT BE EXCLUDED, LICENSOR'S AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE GREATER OF THE AMOUNT YOU PAID TO LICENSOR FOR THE SOFTWARE IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM OR FIFTY U.S. DOLLARS ($50.00).
 
-## Violations
+### 10. Governing Law
 
-The first time you are notified in writing that you have
-violated any of these terms, or done anything with the software
-not covered by your licenses, your licenses can nonetheless
-continue if you come into full compliance with these terms,
-and take practical steps to correct past violations, within
-32 days of receiving notice.  Otherwise, all your licenses
-end immediately.
+This Agreement is governed by and construed in accordance with the laws of the State of Missouri, United States of America, without regard to its conflict-of-law principles. Any dispute arising out of or relating to this Agreement shall be subject to the exclusive jurisdiction of the state and federal courts located in Missouri, USA.
 
-## No Liability
+### 11. Contact and Licensing Inquiries
 
-***As far as the law allows, the software comes as is, without
-any warranty or condition, and the licensor will not be liable
-to you for any damages arising out of these terms or the use
-or nature of the software, under any kind of legal claim.***
-
-## Definitions
-
-The **licensor** is the individual or entity offering these
-terms, and the **software** is the software the licensor makes
-available under these terms.
-
-**You** refers to the individual or entity agreeing to these
-terms.
-
-**Your company** is any legal entity, sole proprietorship,
-or other kind of organization that you work for, plus all
-organizations that have control over, are under the control of,
-or are under common control with that organization.  **Control**
-means ownership of substantially all the assets of an entity,
-or the power to direct its management and policies by vote,
-contract, or otherwise.  Control can be direct or indirect.
-
-**Your licenses** are all the licenses granted to you for the
-software under these terms.
-
-**Use** means anything you do with the software requiring one
-of your licenses.
-
-Required Notice: Copyright (c) 2026 LunarWerx Studios
+- **Licensor:** LunarWerx LLC
+- **Website:** <https://lunarwerx.com>
+- **Community / Inquiries:** <https://discord.gg/PsWpeNUzhk>
+- **Public Storefront:** <https://github.com/LunarWerxs/Watcharr>

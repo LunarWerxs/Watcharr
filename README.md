@@ -352,11 +352,13 @@ Also by [LunarWerx](https://lunarwerx.com): [RepoYeti](https://repoyeti.com),
 
 ## License
 
-Watcharr is free to use at [watcharr.lunarwerx.com](https://watcharr.lunarwerx.com). Its source code
-is private, copyright LunarWerx Studios. Copies of the code published here before 2026-10-30 keep the
-license they came with: [MIT](LICENSES/MIT-legacy.txt) up to commit `25bc710`, then
-[PolyForm Noncommercial 1.0.0](LICENSE). There is no commercial license for sale, because IMDb's API
-says commercial use of its data is not allowed.
+Watcharr is free for personal, non-commercial use and qualified non-profit organizations at
+[watcharr.lunarwerx.com](https://watcharr.lunarwerx.com). Its source code is private, copyright 2026
+LunarWerx LLC, All Rights Reserved. Copies of the code published here before 2026-10-30 keep the
+license they came with: [MIT](LICENSES/MIT-legacy.txt) up to commit `25bc710`, then the
+[Proprietary Software License Agreement](LICENSE). Commercial, business, and government use is not
+licensed, and there is no commercial license for sale, because IMDb's API says commercial use of its
+data is not allowed.
 
 ## Credits
 
