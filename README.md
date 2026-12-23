@@ -10,15 +10,13 @@ Paste a public IMDb list and get two links: one for Radarr, one for Sonarr. Add 
 
 ## TL;DR
 
-- 🎬 &nbsp;**One paste, two links.** Movies go to Radarr and shows go to Sonarr, from the same IMDb list.
-- ⏱️ &nbsp;**Minutes, not hours.** Radarr checks its link every 15 minutes and Sonarr every 5, because each link answers as a Radarr or Sonarr server. An RSS List or Custom List would wait 12 and 6 hours.
-- 🔖 &nbsp;**One-click setup.** Drag the **Add to Radarr / Sonarr** sticker to your bookmarks bar and click it inside Radarr or Sonarr. Your API key never leaves the app.
-- 🔁 &nbsp;**Links that never change.** They are built from the IMDb list's own id, so the same list always gives the same two links.
-- 🛟 &nbsp;**Never goes blank.** If a read of the list fails, both links keep serving the last good copy.
-- 🎟️ &nbsp;**No account to start.** Sign in only if you want the list re-read on its own, about every 15 minutes, or several lists combined into one pair of links. [See it signed in](https://watcharr.lunarwerx.com/?demo) without an account first.
-- 💸 &nbsp;**Free.** No ads, no paywall, no paid tier.
-
-> **[Open watcharr.lunarwerx.com →](https://watcharr.lunarwerx.com)** Paste a list, copy two links, done.
+- **One paste, two links.** Movies go to Radarr and shows go to Sonarr.
+- **Minutes, not hours.** Radarr checks every 15 minutes and Sonarr every 5.
+- **One-click setup.** Drag a button to your bookmarks bar and press it inside Radarr or Sonarr. Your API key never leaves the app.
+- **Your links stay the same.** They come from the list's own number on IMDb.
+- **Never goes blank.** If IMDb cannot be read, the last good list stays up.
+- **No account to start.** Sign in only to combine lists, or to have yours re-read about every 15 minutes. [See it signed in](https://watcharr.lunarwerx.com/?demo)
+- **Free.** No ads and no paid tier.
 
 <img src=".github/demo.gif" alt="An IMDb list link pasted, and its two links made" width="100%">
 
