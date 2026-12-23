@@ -1,35 +1,12 @@
-<div align="center">
+<a href="https://watcharr.lunarwerx.com"><img src=".github/banner.png" alt="IMDb Watcharr: your IMDb list, straight into Radarr and Sonarr" width="100%"></a>
 
-<img alt="IMDb Watcharr: your IMDb list, straight into Radarr and Sonarr" src=".github/banner.png" width="880" />
+# IMDb Watcharr
 
-### Keep your list on IMDb. Radarr and Sonarr pick it up within minutes.
+Paste a public IMDb list and get two links: one for Radarr, one for Sonarr. Add something on IMDb and it shows up there within minutes.
 
-**IMDb Watcharr is a free, hosted service.** Paste a public IMDb watchlist, list or ratings page and get two links back: one Radarr checks every 15 minutes, one Sonarr checks every 5. Nothing to install and no account needed.
+**[Open IMDb Watcharr](https://watcharr.lunarwerx.com)** · [iPhone](https://apps.apple.com/app/id6847553908) · [Android](https://play.google.com/store/apps/details?id=com.lunarwerx.watcharr) · [Set it up](#set-it-up) · [FAQ](#faq)
 
-[![Website](https://img.shields.io/badge/website-watcharr.lunarwerx.com-f5c518?style=flat-square)](https://watcharr.lunarwerx.com)
-[![Free](https://img.shields.io/badge/price-free-f5c518?style=flat-square)](#faq)
-[![Works with Radarr and Sonarr](https://img.shields.io/badge/works_with-Radarr_%26_Sonarr-f5c518?style=flat-square)](#set-it-up)
-[![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
-
-[**▶ Open IMDb Watcharr**](https://watcharr.lunarwerx.com) · [Download on the App Store](https://apps.apple.com/app/id6847553908) · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.lunarwerx.watcharr) · [Features](#features) · [Set it up](#set-it-up) · [How it works](#how-it-works) · [FAQ](#faq)
-
-<br />
-
-<img src=".github/demo.gif" alt="Watcharr in motion: an IMDb list link pasted and generated, its two links and the Add to Radarr / Sonarr sticker appearing beside a fan of the list's covers, then a title's details opening" width="800" />
-
-</div>
-
----
-
-**IMDb Watcharr imports your IMDb watchlist into Radarr and Sonarr.** Sonarr dropped its built-in IMDb
-list import in 2025, and Radarr's IMDb list stopped working when IMDb changed its export format.
-IMDb Watcharr fills that gap. It reads a public IMDb watchlist, list or ratings page through IMDb's own API and serves it
-back as two links: the movies for Radarr, the shows for Sonarr. Each app adds its link as a list of
-its own kind, so a movie or show you add on IMDb lands in Radarr or Sonarr, and from there in Plex,
-Jellyfin or Emby, within minutes. No Trakt account in the middle, no script to keep running, nothing
-to install.
-
-Not to be confused with [sbondCo/Watcharr](https://github.com/sbondCo/Watcharr), a self-hosted watched-list tracker. IMDb Watcharr is a separate project that syncs IMDb lists into Radarr and Sonarr.
+[![Stars](https://img.shields.io/github/stars/LunarWerxs/Watcharr?color=f6b02e)](https://github.com/LunarWerxs/Watcharr/stargazers) [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
 
 ## TL;DR
 
@@ -43,75 +20,7 @@ Not to be confused with [sbondCo/Watcharr](https://github.com/sbondCo/Watcharr),
 
 > **[Open watcharr.lunarwerx.com →](https://watcharr.lunarwerx.com)** Paste a list, copy two links, done.
 
----
-
-## Features
-
-|  |  |
-|---|---|
-| 🎬 **Movies to Radarr, shows to Sonarr** | One IMDb list splits in two: movies and TV movies for Radarr, series and mini-series for Sonarr. The page counts each before you copy anything |
-| ⏱️ **Radarr's and Sonarr's own list type** | Each link answers as a small Radarr or Sonarr v3 API, so the apps read it like another Radarr or Sonarr: every 15 and every 5 minutes. The same links still work as an RSS List and a Custom List |
-| 🔖 **Add to Radarr / Sonarr in one click** | A bookmark that runs inside your own Radarr or Sonarr, with that page's API key. It asks for a Quality Profile and Root Folder, adds the list with Search on Add on, swaps out an older RSS or Custom List of the same link, and reads it at once. Click it again to remove the list |
-| 🧭 **Watchlists, lists and ratings** | Any public watchlist, list or ratings page, from the desktop site, the phone site (`m.imdb.com`) or IMDb's language paths (`imdb.com/de/list/…`) |
-| ⭐ **Ratings keep their scores** | A ratings page's links carry each title's score out of 10: in the RSS, on each title Radarr and Sonarr read, and as tags `imdb-rated-1` to `imdb-rated-10`, so a list can be split by score with the app's own Tags filter |
-| 🔗 **One combined link** | The link icon beside a list's name copies one link with every title, movies and shows together, with their ids, scores or dates added: for an AI or a script, not for the apps |
-| 🔁 **Links that never change** | Built from the IMDb list's id, so you set them up once and pasting the list again gives the same two links |
-| 📺 **Shows matched for Sonarr** | Sonarr adds shows by their TheTVDB id, which Watcharr finds through TVMaze and then TMDB. A show neither knows is left out rather than passed along broken, and the page lists which ones and why |
-| 🍿 **Covers and details** | The list's covers in a row, each opening TMDB's plot, genres, rating, backdrop and trailer, a View on IMDb link, and a Request with [Askarr](https://askarr.com) step |
-| 🔄 **Keeps itself current** | Sign in and the list is re-read about every 15 minutes. Your library shows every feed you follow, and a bell tells you when a list has failed three reads in a row |
-| 👪 **Shared lists** | One Radarr link and one Sonarr link for the whole house. Sign in, make a shared list, add as many IMDb lists as you like, and send the join link: everyone who joins adds their own watchlist. A title on two lists is added once |
-| 🛟 **Last good copy** | A failed read never empties your Radarr or Sonarr list: the links keep serving the last good snapshot, and the failure is recorded on the feed |
-| 📱 **Works on a phone** | Paste, copy and browse from any screen. The one-click sticker shows on bigger screens, where there is a bookmarks bar |
-
-<div align="center">
-  <img src=".github/screenshots/result.png" width="88%" alt="A generated list: 70 titles, 48 movies, 19 shows and 1 skipped, a fan of its covers, the Radarr and Sonarr links with their Copy buttons and setup paths, and the Add to Radarr / Sonarr sticker under them" />
-  <br /><sub>One list, two links, and the one-click sticker</sub>
-  <br /><br />
-  <img src=".github/screenshots/title-popup.png" width="72%" alt="A title's popup: Iron Man's backdrop and cover, its year, runtime and rating, genres and plot from TMDB, and the View on IMDb and Request with Askarr buttons" />
-  <br /><sub>Any cover opens the title, with details from TMDB</sub>
-</div>
-
-<br />
-
-<table align="center">
-  <tr>
-    <td align="center"><img src=".github/screenshots/phone-home.png" width="230" alt="Watcharr's home page on a phone: the headline, the IMDb link field and the Generate button" /></td>
-    <td align="center"><img src=".github/screenshots/phone-result.png" width="230" alt="A generated list on a phone: its covers, counts, and the Radarr and Sonarr links with Copy buttons" /></td>
-    <td align="center"><img src=".github/screenshots/phone-popup.png" width="230" alt="A title's details on a phone: The Incredible Hulk, its trailer, plot, and View on IMDb and Request with Askarr buttons" /></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Paste a link</sub></td>
-    <td align="center"><sub>Copy your two links</sub></td>
-    <td align="center"><sub>Browse what is on the list</sub></td>
-  </tr>
-</table>
-
----
-
-## One link, a whole workaround gone
-
-| Instead of... | You already have it |
-|---|---|
-| **Radarr's IMDb list import**, which broke when IMDb changed its export format | A link Radarr reads as its own list type, every 15 minutes |
-| **Sonarr's IMDb list import**, removed in 2025 | A link Sonarr reads as its own list type, every 5 minutes |
-| A **Trakt account** plus a **sync script** to keep running (Traktarr and friends) | Nothing to host and no second account: Watcharr reads IMDb's own API |
-| An **RSS List** or **Custom List** the apps read every 12 or 6 hours | The same link, read every 15 or 5 minutes |
-| **Copying titles by hand** every time the list changes | A link that follows the IMDb list as it changes |
-
-Nothing gets copied into a second service you have to manage. Your list stays on IMDb; Radarr and
-Sonarr pick it up from there.
-
----
-
-## ⭐ Like it? Help it grow
-
-Free, no ads, no paywall. If Watcharr saves you a chore, a few seconds goes a long way:
-
-- ⭐ **[Star the repo](https://github.com/LunarWerxs/Watcharr)**: the clearest signal that this is worth maintaining.
-- 💬 **[Join the Discord](https://discord.gg/PsWpeNUzhk)**: questions, ideas, and somewhere to shout when something breaks.
-- 🐛 **[Open an issue](https://github.com/LunarWerxs/Watcharr/issues)**: a list that will not read, a show that should have matched, a step that confused you.
-
----
+<img src=".github/demo.gif" alt="An IMDb list link pasted, and its two links made" width="100%">
 
 ## Set it up
 
@@ -151,9 +60,74 @@ The links are built from the IMDb id, so the same list always maps to the same t
 | A watchlist: `imdb.com/user/p.kdbeq6dtmzzpiin4k7t4fnunf4/watchlist/` | `…/radarr/p/p.kdbeq6dtmzzpiin4k7t4fnunf4`<br>`…/sonarr/p/p.kdbeq6dtmzzpiin4k7t4fnunf4` |
 | Ratings: `imdb.com/user/p.kdbeq6dtmzzpiin4k7t4fnunf4/ratings/` | `…/radarr/r/p.kdbeq6dtmzzpiin4k7t4fnunf4`<br>`…/sonarr/r/p.kdbeq6dtmzzpiin4k7t4fnunf4` |
 
----
+## Features
+
+<details>
+<summary>Everything it does</summary>
+
+|  |  |
+|---|---|
+| 🎬 **Movies to Radarr, shows to Sonarr** | One IMDb list splits in two: movies, TV movies and direct-to-video films for Radarr, series and mini-series for Sonarr. The page counts each before you copy anything |
+| ⏱️ **Radarr's and Sonarr's own list type** | Each link answers as a small Radarr or Sonarr v3 API, so the apps read it like another Radarr or Sonarr: every 15 and every 5 minutes. The same links still work as an RSS List and a Custom List |
+| 🔖 **Add to Radarr / Sonarr in one click** | A bookmark that runs inside your own Radarr or Sonarr, with that page's API key. It asks for a Quality Profile and Root Folder, adds the list with Search on Add on, swaps out an older RSS or Custom List of the same link, and reads it at once. Click it again to remove the list |
+| 🧭 **Watchlists, lists and ratings** | Any public watchlist, list or ratings page, from the desktop site, the phone site (`m.imdb.com`) or IMDb's language paths (`imdb.com/de/list/…`) |
+| ⭐ **Ratings keep their scores** | A ratings page's links carry each title's score out of 10: in the RSS, on each title Radarr and Sonarr read, and as tags `imdb-rated-1` to `imdb-rated-10`, so a list can be split by score with the app's own Tags filter |
+| 🔗 **One combined link** | The link icon beside a list's name copies one link with every title, movies and shows together, with their ids, scores or dates added: for an AI or a script, not for the apps |
+| 🔁 **Links that never change** | Built from the IMDb list's id, so you set them up once and pasting the list again gives the same two links |
+| 📺 **Shows matched for Sonarr** | Sonarr adds shows by their TheTVDB id, which Watcharr finds through TVMaze and then TMDB. A show neither knows is left out rather than passed along broken, and the page lists which ones and why |
+| 🍿 **Covers and details** | The list's covers in a row, each opening TMDB's plot, genres, rating, backdrop and trailer, a View on IMDb link, and a Request with [Askarr](https://askarr.com) step |
+| 🔄 **Keeps itself current** | Sign in and the list is re-read about every 15 minutes. Your library shows every feed you follow, and a bell tells you when a list has failed three reads in a row |
+| 👪 **Shared lists** | One Radarr link and one Sonarr link for the whole house. Sign in, make a shared list, add as many IMDb lists as you like, and send the join link: everyone who joins adds their own watchlist. A title on two lists is added once |
+| 🛟 **Last good copy** | A failed read never empties your Radarr or Sonarr list: the links keep serving the last good snapshot, and the failure is recorded on the feed |
+| 📱 **Works on a phone** | Paste, copy and browse from any screen. The one-click sticker shows on bigger screens, where there is a bookmarks bar |
+
+<div align="center">
+  <img src=".github/screenshots/result.png" width="88%" alt="A generated list: 70 titles, 48 movies, 19 shows and 1 skipped, a fan of its covers, the Radarr and Sonarr links with their Copy buttons and setup paths, and the Add to Radarr / Sonarr sticker under them" />
+  <br /><sub>One list, two links, and the one-click sticker</sub>
+  <br /><br />
+  <img src=".github/screenshots/title-popup.png" width="72%" alt="A title's popup: Iron Man's backdrop and cover, its year, runtime and rating, genres and plot from TMDB, and the View on IMDb and Request with Askarr buttons" />
+  <br /><sub>Any cover opens the title, with details from TMDB</sub>
+</div>
+
+<br />
+
+<table align="center">
+  <tr>
+    <td align="center"><img src=".github/screenshots/phone-home.png" width="230" alt="Watcharr's home page on a phone: the headline, the IMDb link field and the Generate button" /></td>
+    <td align="center"><img src=".github/screenshots/phone-result.png" width="230" alt="A generated list on a phone: its covers, counts, and the Radarr and Sonarr links with Copy buttons" /></td>
+    <td align="center"><img src=".github/screenshots/phone-popup.png" width="230" alt="A title's details on a phone: The Incredible Hulk, its trailer, plot, and View on IMDb and Request with Askarr buttons" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Paste a link</sub></td>
+    <td align="center"><sub>Copy your two links</sub></td>
+    <td align="center"><sub>Browse what is on the list</sub></td>
+  </tr>
+</table>
+
+</details>
+
+## One link, a whole workaround gone
+
+<details>
+<summary>What it replaces</summary>
+
+| Instead of... | You already have it |
+|---|---|
+| **Radarr's IMDb list import**, which broke when IMDb changed its export format | A link Radarr reads as its own list type, every 15 minutes |
+| **Sonarr's IMDb list import**, removed in 2025 | A link Sonarr reads as its own list type, every 5 minutes |
+| A **Trakt account** plus a **sync script** to keep running (Traktarr and friends) | Nothing to host and no second account: Watcharr reads IMDb's own API |
+| An **RSS List** or **Custom List** the apps read every 12 or 6 hours | The same link, read every 15 or 5 minutes |
+| **Copying titles by hand** every time the list changes | A link that follows the IMDb list as it changes |
+
+Nothing gets copied into a second service you have to manage. Your list stays on IMDb; Radarr and
+Sonarr pick it up from there.
+
+</details>
 
 ## How it works
+
+<details>
+<summary>From IMDb to your library</summary>
 
 ```
                  paste a list                        every 15 / 5 minutes
@@ -181,7 +155,7 @@ The links are built from the IMDb id, so the same list always maps to the same t
 - **An unchanged list is not rebuilt.** Each snapshot is fingerprinted, so a read that finds nothing
   new writes nothing.
 
----
+</details>
 
 ## Watcharr on your phone
 
@@ -198,6 +172,9 @@ Reminders and diagnostic sharing are optional and start off.
 
 ## Privacy
 
+<details>
+<summary>What it keeps</summary>
+
 - **Making links needs nothing but a public IMDb URL.** No account, no email.
 - **Signing in with Connections** lets Watcharr remember which lists you follow using your account ID.
   Watcharr uses your display name for mobile sessions and shared lists. Other members see your
@@ -210,9 +187,12 @@ Reminders and diagnostic sharing are optional and start off.
 - **Analytics are LunarWerx's own:** a page-view pixel that honours Do Not Track and Global Privacy
   Control, and a once-a-session visit ping with a random visitor id. No IP address is stored.
 
----
+</details>
 
 ## Known limits
+
+<details>
+<summary>What it cannot do</summary>
 
 - **New lists need an initial sync.** Until it finishes, the links return `503` with a
   `Retry-After` header. The page updates automatically when the list is ready.
@@ -227,9 +207,12 @@ Reminders and diagnostic sharing are optional and start off.
 - **Personal use only.** IMDb's API forbids public and commercial use of its data, so Watcharr feeds
   one household's Radarr and Sonarr, not a public index or a business.
 
----
+</details>
 
 ## How it compares
+
+<details>
+<summary>Beside the other ways</summary>
 
 - **Trakt bridges** (Radarr's Trakt lists, Traktarr and similar) route an IMDb list through a
   separate Trakt account, and often a script you host, before Radarr or Sonarr ever see it. Watcharr
@@ -239,9 +222,12 @@ Reminders and diagnostic sharing are optional and start off.
   thing: your IMDb list, as Radarr's and Sonarr's own list type, with no account needed.
 - **Copying titles by hand** works once. Watcharr's links follow the list as it changes.
 
----
+</details>
 
 ## FAQ
+
+<details>
+<summary>Questions and answers</summary>
 
 <details>
 <summary><b>How do I import my IMDb watchlist into Radarr?</b></summary>
@@ -338,9 +324,20 @@ Radarr and Sonarr reach it over the network, so nothing runs on your machine.
 
 </details>
 
----
+</details>
+
+## ⭐ Like it? Help it grow
+
+Free, no ads, no paywall. If Watcharr saves you a chore, a few seconds goes a long way:
+
+- ⭐ **[Star the repo](https://github.com/LunarWerxs/Watcharr)**: the clearest signal that this is worth maintaining.
+- 💬 **[Join the Discord](https://discord.gg/PsWpeNUzhk)**: questions, ideas, and somewhere to shout when something breaks.
+- 🐛 **[Open an issue](https://github.com/LunarWerxs/Watcharr/issues)**: a list that will not read, a show that should have matched, a step that confused you.
 
 ## Also from LunarWerx
+
+<details>
+<summary>Our other media apps</summary>
 
 **Want a single title rather than a whole list?** [Askarr](https://askarr.com) lets you search any
 movie or show from any browser and request it; the Askarr Monitor on your Windows PC adds it to your
@@ -349,6 +346,8 @@ own Radarr and Sonarr, so neither has to face the internet.
 Also by [LunarWerx](https://lunarwerx.com): [RepoYeti](https://repoyeti.com),
 [AgentHydra](https://agenthydra.lunarwerx.com), [SageThumbs 2K](https://sagethumbs.lunarwerx.com) and
 [DevWebUI](https://devwebui.lunarwerx.com).
+
+</details>
 
 ## License
 
@@ -359,6 +358,25 @@ license they came with: [MIT](LICENSES/MIT-legacy.txt) up to commit `25bc710`, t
 [Proprietary Software License Agreement](LICENSE). Commercial, business, and government use is not
 licensed, and there is no commercial license for sale, because IMDb's API says commercial use of its
 data is not allowed.
+
+## What IMDb Watcharr is
+
+<details>
+<summary>The longer description</summary>
+
+**IMDb Watcharr imports your IMDb watchlist into Radarr and Sonarr.** Sonarr dropped its built-in IMDb
+list import in 2025, and Radarr's IMDb list stopped working when IMDb changed its export format.
+IMDb Watcharr fills that gap. It reads a public IMDb watchlist, list or ratings page through IMDb's own API and serves it
+back as two links: the movies for Radarr, the shows for Sonarr. Each app adds its link as a list of
+its own kind, so a movie or show you add on IMDb lands in Radarr or Sonarr, and from there in Plex,
+Jellyfin or Emby, within minutes. No Trakt account in the middle, no script to keep running, nothing
+to install.
+
+Not to be confused with [sbondCo/Watcharr](https://github.com/sbondCo/Watcharr), a self-hosted watched-list tracker. IMDb Watcharr is a separate project that syncs IMDb lists into Radarr and Sonarr.
+
+IMDb Watcharr is made by [LunarWerx Studios](https://lunarwerx.com), an independent software studio.
+
+</details>
 
 ## Credits
 
