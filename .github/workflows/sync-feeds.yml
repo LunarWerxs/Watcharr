@@ -11,9 +11,9 @@ on:
     # with an empty queue asks the Worker once and stops. GitHub delays scheduled
     # runs under load, so treat both cadences as floors rather than a clock.
     - cron: "5,10,20,25,35,40,50,55 * * * *"
-  # The Worker dispatches this with scope=requested when someone pastes a list,
-  # so a new list fills in about a minute instead of on the next tick. By hand,
-  # leave it on `all`.
+  # By hand, leave it on `all`. Nothing starts this for a pasted list: the sync
+  # server asks the Worker for its queue about once a minute, and this workflow
+  # is the fallback for when that server is down.
   workflow_dispatch:
     inputs:
       scope:

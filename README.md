@@ -65,7 +65,7 @@ The links are built from the IMDb id, so the same list always maps to the same t
 
 |  |  |
 |---|---|
-| 🎬 **Movies to Radarr, shows to Sonarr** | One IMDb list splits in two: movies, TV movies and direct-to-video films for Radarr, series and mini-series for Sonarr. The page counts each before you copy anything |
+| 🎬 **Movies to Radarr, shows to Sonarr** | One IMDb list splits in two: movies, TV movies, direct-to-video films, TV specials and shorts for Radarr, series and mini-series for Sonarr. The page counts each before you copy anything |
 | ⏱️ **Radarr's and Sonarr's own list type** | Each link answers as a small Radarr or Sonarr v3 API, so the apps read it like another Radarr or Sonarr: every 15 and every 5 minutes. The same links still work as an RSS List and a Custom List |
 | 🔖 **Add to Radarr / Sonarr in one click** | A bookmark that runs inside your own Radarr or Sonarr, with that page's API key. It asks for a Quality Profile and Root Folder, adds the list with Search on Add on, swaps out an older RSS or Custom List of the same link, and reads it at once. Click it again to remove the list |
 | 🧭 **Watchlists, lists and ratings** | Any public watchlist, list or ratings page, from the desktop site, the phone site (`m.imdb.com`) or IMDb's language paths (`imdb.com/de/list/…`) |
